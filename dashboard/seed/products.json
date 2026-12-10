@@ -1,0 +1,269 @@
+[
+  {
+    "slug": "myo-inositol",
+    "name_ar": "مايو إينوزيتول",
+    "name_en": "Myo-Inositol",
+    "cat_ar": "صحة المرأة والخصوبة والتمثيل الغذائي",
+    "cat_en": "Women's Health, Fertility & Metabolism",
+    "image": "webp/MYO-Inositol.webp",
+    "desc_ar": "مكمل غذائي متطور يعتمد على المايو-إينوزيتول النقي لدعم الإشارات الخلوية واستعادة الاستجابة الهرمونية الطبيعية. يعالج الجذور الحيوية لتكيس المبايض (PCOS) من خلال تحسين حساسية الأنسولين، تقليل هرمونات الذكورة (الأندروجينات)، وتنشيط استجابة هرمون FSH لاستعادة التبويض وتنظيم الدورة الشهرية وتحسين جودة البويضات، بالإضافة إلى دعم الإشارات العصبية والصحة المعرفية.",
+    "desc_en": "A physiological supplement formulated with Myo-Inositol to restore intracellular signaling and normal cellular response to hormones. It targets the root cause of Polycystic Ovary Syndrome (PCOS) by improving insulin sensitivity, reducing hyperandrogenism, and optimizing FSH signaling to restore ovulation, improve oocyte quality, and regulate menstrual cycles, while supporting cognitive and neural pathways.",
+    "comp_ar": [
+      "Myo-Inositol: 500 مجم."
+    ],
+    "comp_en": [
+      "Myo-Inositol : 500 mg."
+    ],
+    "usp_ar": "يعيد التوازن البيولوجي الداخلي لحويصلات المبيض  ويعالج الجذور الخلوية لتكيس المبايض والأنسولين بدلاً من الاكتفاء بتسكين الأعراض.",
+    "usp_en": "Restores the physiological intra-follicular ratio, acting as an intracellular translator to correct the root cellular causes of PCOS and insulin resistance.",
+    "sort": 1,
+    "published": true
+  },
+  {
+    "slug": "dropegen",
+    "name_ar": "دروبيجين",
+    "name_en": "Dropegen",
+    "cat_ar": "دعم الأعصاب والتمثيل الغذائي (نقط بالفم)",
+    "cat_en": "Nervous System & B-Complex Drops",
+    "image": "webp/Dropegen.webp",
+    "desc_ar": "أول نقط بالفم تحتوي على مجموعة فيتامين ب المركب الكاملة (8 فيتامينات B) مدعمة بالإينوزيتول والتشولين بنكهة البرتقال. توفر امتصاصًا سريعًا ومباشرًا يتجاوز أحماض المعدة والكبد. تدعم سلامة غلاف المايلين للأعصاب، تصنيع النواقل العصبية، إنتاج الطاقة، وتخفيف آلام الأعصاب واعتلال الأعصاب السكري، وهي مناسبة لكافة الأعمار من الأطفال والبالغين مع سهولة ضبط الجرعة.",
+    "desc_en": "The first full-spectrum Vitamin B complex drops (all 8 B-vitamins) enriched with Inositol and Choline in an orange flavor. Offers superior oral/sublingual absorption that bypasses stomach acids and liver first-pass metabolism. Supports myelin sheath maintenance, neurotransmitter synthesis, energy production, and relieves diabetic and peripheral neuropathy for both children and adults.",
+    "comp_ar": [
+      "لكل 1 مل: B1 : 1.5 مجم.",
+      "B2 : 1.7 مجم.",
+      "B3 : 15 مجم.",
+      "B5 : 30 مجم.",
+      "B6 : 2 مجم.",
+      "B7 (Biotin) : 400 ميكروجرام.",
+      "B9 (Methyl folate) : 400 ميكروجرام.",
+      "B12 : 400 ميكروجرام.",
+      "Inositol : 25 مجم.",
+      "Choline : 2 مجم."
+    ],
+    "comp_en": [
+      "Per 1 mL:",
+      " B1 : 1.5 mg.",
+      "B2 : 1.7 mg.",
+      "B3 : 15 mg.",
+      "B5 : 30 mg.",
+      "B6 : 2 mg.",
+      "B7 (Biotin) : 400 mcg.",
+      "B9 (Methyl folate) : 400 mcg.",
+      "B12 : 400 mcg.",
+      "Inositol : 25 mg.",
+      "Choline : 2 mg."
+    ],
+    "usp_ar": "أول نقط فيتامين B المركب المكتملة بالفم في مصر بامتصاص فائق يماثل الحقن وسهولة استخدام تناسب جميع الأعمار (\"قطارة واحدة تناسب الجميع\").",
+    "usp_en": "First 8-vitamin B complex liquid dropper with Inositol & Choline in Egypt offering maximum sublingual absorption for all age groups (\"One dropper fits all\").",
+    "sort": 2,
+    "published": true
+  },
+  {
+    "slug": "pengeflam-syrup",
+    "name_ar": "بينجيفلام شراب",
+    "name_en": "Pengeflam Syrup",
+    "cat_ar": "مضاد للالتهاب والتورم وإنزيم هضمي",
+    "cat_en": "Anti-inflammatory, Anti-edematous & Digestive Enzyme",
+    "image": "webp/Pengeflam.webp",
+    "desc_ar": "شراب مضاد للالتهاب والتورم يحتوي على إنزيم ألفا أميليز الطبيعي (1000 U.CEIP لكل 5 مل) بنكهة اليوسفي اللذيذة. يعمل على تكسير البروتينات و السكريات المتراكمة في موقع الالتهاب لتخفيف التورم، ضبط نفاذية الأوعية الدموية، وتسريع التئام الأنسجة. كما يقوم بتفكيك الغشاء الحيوي (Biofilm) للبكتيريا لتعزيز اختراق المضادات الحيوية، وهو مناسب للأطفال والبالغين.",
+    "desc_en": "An anti-inflammatory and anti-edematous syrup containing natural Alpha-Amylase enzyme (1000 U.CEIP per 5 ml) with a pleasant mandarin flavor. It breaks down accumulated proteins and polysaccharides at inflammatory sites, reduces vascular permeability, accelerates edema resorption, and disrupts bacterial biofilms to boost antibiotic efficacy in pediatric and adult patients.",
+    "comp_ar": [
+      "ألفا أميليز طبيعي : 1000 وحدة U.CEIP لكل 5 مل."
+    ],
+    "comp_en": [
+      "Natural Alpha-Amylase : 1000 U.CEIP per 5 mL."
+    ],
+    "usp_ar": "إنزيم طبيعي ثلاثي التأثير (مضاد للالتهاب، مضاد للتورم، ومفكك للـ Biofilm البكتيري) مع أعلى درجات الأمان وبدون آلام أو آثار جانبية على المعدة أو الكلى.",
+    "usp_en": "Natural triple-action enzyme (anti-inflammatory, anti-edematous, and anti-biofilm agent) providing high efficacy without NSAID-related gastrointestinal or renal side effects.",
+    "sort": 3,
+    "published": true
+  },
+  {
+    "slug": "vinobark",
+    "name_ar": "فينوبارك",
+    "name_en": "Vinobark",
+    "cat_ar": "صحة الأوردة والأوعية الدموية الدقيقة",
+    "cat_en": "Venous & Microvascular Health",
+    "image": "webp/Vinobark.webp",
+    "desc_ar": "تركيبة متطورة ذات تأثير مزدوج تجمع بين مستخلص لحاء الصنوبر عالي التركيز (100 مجم يحتوي على 95% OPCs) والحمض الأميني L-Leucine بتركيز (30 مجم). تقوي جدار الوريد والشعيرات الدموية وتمنع تسرب السوائل لتخفيف التورم والثقل والألم (من الخارج)، وتحفز إنتاج أكسيد النيتريك (NO) لتنشيط الدورة الدموية الدقيقة وتجنب التجلطات (من الداخل)، مع تنشيط مسار مسار mTOR لإصلاح وتجديد الأنسجة الوعائية التالفة.",
+    "desc_en": "A dual-action formula combining high-potency Pine Bark Extract (100 mg with 95% OPCs) and L-Leucine (30 mg). It fortifies venous walls and reduces capillary permeability to control edema and leg heaviness (Protect), regulates physiological nitric oxide (NO) for optimal microcirculation (Regulate), and activates the mTOR pathway for structural tissue repair (Recover).",
+    "comp_ar": [
+      "مستخلص لحاء الصنوبر : 100 مجم بتركيز 95% OPCs.",
+      "L-Leucine : 30 مجم."
+    ],
+    "comp_en": [
+      "Pine Bark Extract : 100 mg standardized to 95% OPCs.",
+      "L-Leucine : 30 mg."
+    ],
+    "usp_ar": "نهج متكامل ثلاثي المحاور (حماية جدار الوريد، تنظيم التدفق الدموي، وإصلاح الأنسجة عبر L-Leucine) يوفر حلولاً جذرية وطويلة الأمد لصحة الأوردة والدوالي.",
+    "usp_en": "Integrated 3-pillar approach (Protect, Regulate, Recover) combining 95% OPCs with L-Leucine for structural repair and long-term venous integrity.",
+    "sort": 4,
+    "published": true
+  },
+  {
+    "slug": "vitatrictol",
+    "name_ar": "فيتاتريكتول",
+    "name_en": "Vitatrictol",
+    "cat_ar": "مكمل غذائي وفيتامينات شاملة",
+    "cat_en": "Comprehensive Multivitamins & Minerals",
+    "image": "webp/Vitatrictol.webp",
+    "desc_ar": "مكمل غذائي متكامل وشامل يضم 20 عنصرًا غذائيًا متوازنًا من الفيتامينات الأساسية والمعادن ومضادات الأكسدة. يدعم كفاءة الجهاز المناعي، يقوي الجهاز العصبي، يساهم في التكوين الطبيعي لكريات الدم الحمراء والهيموجلوبين، ويحارب الإجهاد والبدني والعصبي. صُمم خصيصًا لتلبية الاحتياجات الغذائية في مراحل النمو والمراهقة، فترة الحمل والرضاعة، وحالات ما قبل وبعد العمليات الجراحية.",
+    "desc_en": "A comprehensive dietary supplement providing 20 optimal nutrients including essential vitamins, minerals, and antioxidants. It boosts immunity, supports nervous system health, contributes to normal red blood cell and hemoglobin formation, and reduces physical and mental fatigue across key life stages such as adolescence, pregnancy, lactation, and surgical recovery.",
+    "comp_ar": [
+      "فيتامين B1 : 4 مجم.",
+      "فيتامين B2 : 3 مجم.",
+      "فيتامين B3 : 20 مجم.",
+      "فيتامين B5 : 6 مجم.",
+      "فيتامين B6 : 10 مجم.",
+      "بيوتين : 150 ميكروجرام.",
+      "حمض الفوليك : 400 ميكروجرام.",
+      "فيتامين B12 : 6 ميكروجرام.",
+      "فيتامين D3 : 400 وحدة دولية.",
+      "فيتامين C : 75 مجم.",
+      "فيتامين E : 25 مجم.",
+      "كولين : 2 مجم.",
+      "فيتامين K : 75 ميكروجرام.",
+      "إينوزيتول : 25 مجم.",
+      "سيلينيوم : 35 ميكروجرام.",
+      "زنك : 15 مجم.",
+      "نحاس : 1 مجم.",
+      "حديد : 20 مجم.",
+      "يود : 150 ميكروجرام.",
+      "ماغنسيوم : 100 مجم."
+    ],
+    "comp_en": [
+      "Vitamin B1 : 4 mg.",
+      "Vitamin B2 : 3 mg.",
+      "Vitamin B3 : 20 mg.",
+      "Vitamin B5 : 6 mg.",
+      "Vitamin B6 : 10 mg.",
+      "Biotin : 150 mcg.",
+      "Folic acid : 400 mcg.",
+      "Vitamin B12 : 6 mcg.",
+      "Vitamin D3 : 400 IU.",
+      "Vitamin C : 75 mg.",
+      "Vitamin E : 25 mg.",
+      "Choline : 2 mg.",
+      "Vitamin K : 75 mcg.",
+      "Inositol : 25 mg.",
+      "Selenium : 35 mcg.",
+      "Zinc : 15 mg.",
+      "Copper : 1 mg.",
+      "Iron : 20 mg.",
+      "Iodine : 150 mcg.",
+      "Magnesium : 100 mg."
+    ],
+    "usp_ar": "20 عنصرًا غذائيًا متوازناً في قرص واحد يوميًا للتغطية الشاملة والمثالية للمناعة والأعصاب والدم والطاقة.",
+    "usp_en": "20 essential nutrients in a single daily tablet offering full-spectrum, optimal support for immunity, nervous system, red blood cells, and vitality.",
+    "sort": 5,
+    "published": true
+  },
+  {
+    "slug": "bocaa-mouth-spray",
+    "name_ar": "بوكا بخاخ للفم",
+    "name_en": "Bocaa Mouth Spray",
+    "cat_ar": "العناية بالفم",
+    "cat_en": "Oral Care",
+    "image": "webp/Boccawebp.webp",
+    "desc_ar": "بخاخ للعناية بالفم بنكهة التفاح الأخضر.",
+    "desc_en": "A green apple flavored mouth spray for oral care.",
+    "comp_ar": [
+      "تركيبة منعشة ومهدئة للعناية اليومية بالفم بنكهة التفاح الأخضر."
+    ],
+    "comp_en": [
+      "Refreshing and soothing daily oral-care formula with green apple flavor."
+    ],
+    "usp_ar": "عناية متكاملة وانتعاش فوري بالفم بنكهة التفاح الأخضر.",
+    "usp_en": "Instant freshness and comprehensive oral care with green apple flavor.",
+    "sort": 6,
+    "published": true
+  },
+  {
+    "slug": "bocaa-gel",
+    "name_ar": "بوكا جل",
+    "name_en": "Bocaa Gel",
+    "cat_ar": "العناية بالفم",
+    "cat_en": "Oral Care",
+    "image": "webp/Boccawebp.webp",
+    "desc_ar": "جل للعناية بالفم بنكهة التفاح الأخضر.",
+    "desc_en": "A green apple flavored oral-care gel.",
+    "comp_ar": [
+      "تركيبة جل ملطفة لحماية وتهدئة اللثة والأنسجة الفموية."
+    ],
+    "comp_en": [
+      "Soothing and protective oral-care gel for gums and oral tissues."
+    ],
+    "usp_ar": "حماية وتهدئة للأنسجة الفموية بنكهة التفاح الأخضر.",
+    "usp_en": "Soothing oral care and tissue protection with green apple flavor.",
+    "sort": 7,
+    "published": true
+  },
+  {
+    "slug": "vince-tork-spray",
+    "name_ar": "فينس تورك سبراي",
+    "name_en": "Vince Tork Spray",
+    "cat_ar": "بخاخ موضعي",
+    "cat_en": "Topical Spray",
+    "image": "webp/vince.webp",
+    "desc_ar": "بخاخ موضعي مهدئ للاستخدام الخارجي.",
+    "desc_en": "A soothing topical spray for external use.",
+    "comp_ar": [
+      "تركيبة موضعية مهدئة وسريعة الامتصاص للاستخدام الخارجي."
+    ],
+    "comp_en": [
+      "Soothing, fast-absorbing topical formula for external use."
+    ],
+    "usp_ar": "تركيبة بخاخ سهلة الاستخدام وسريعة الامتصاص.",
+    "usp_en": "An easy-to-use, fast-absorbing spray format.",
+    "sort": 8,
+    "published": true
+  },
+  {
+    "slug": "sea-rosanda",
+    "name_ar": "سي روزاندا",
+    "name_en": "Sea Rosanda",
+    "cat_ar": "بخاخ أنف إيزوتونيك 0.9%",
+    "cat_en": "0.9% Isotonic Nasal Spray",
+    "image": "webp/Sea Rosanda%20.webp",
+    "desc_ar": "محلول ملحي إيزوتونيك 0.9% لتنظيف وترطيب الممرات الأنفية، مع حمض الهيالورونيك والبانثينول للعناية اليومية.",
+    "desc_en": "A 0.9% isotonic saline spray that gently cleanses and moisturizes the nasal passages, enriched with hyaluronic acid and panthenol for daily nasal care.",
+    "comp_ar": [
+      "محلول ملحي إيزوتونيك : 0.9%.",
+      "حمض الهيالورونيك + بانثينول : التركيزات غير موضحة.",
+      "الحجم : 70 مل."
+    ],
+    "comp_en": [
+      "Isotonic saline solution : 0.9%.",
+      "Hyaluronic Acid + Panthenol : concentrations not provided.",
+      "Volume : 70 mL."
+    ],
+    "usp_ar": "تنظيف وترطيب وتهدئة الأنف في بخاخ واحد، 70 مل.",
+    "usp_en": "Gentle cleansing, moisturizing and soothing nasal care in a 70 mL spray.",
+    "sort": 9,
+    "published": true
+  },
+  {
+    "slug": "wavodentova",
+    "name_ar": "ويفو دينتوفا",
+    "name_en": "WAVO Dentova",
+    "cat_ar": "جيل العناية باللثة أثناء التسنين للأطفال",
+    "cat_en": "Teething & Gum Care Gel for Children",
+    "image": "webp/WAVODENTOVA.webp",
+    "desc_ar": "جيل للعناية باللثة أثناء التسنين للأطفال، بتركيبة تحتوي على هيالورونات الصوديوم والبابونج والبروبوليس والبانثينول، مع الزايليتول وتخمير اللاكتوباسيلس.",
+    "desc_en": "A children’s teething and gum-care gel with sodium hyaluronate, chamomile, propolis and panthenol, supported by xylitol and lactobacillus ferment.",
+    "comp_ar": [
+      "هيالورونات الصوديوم + مستخلص البابونج + مستخلص البروبوليس + بانثينول.",
+      "زايليتول + تخمير اللاكتوباسيلس.",
+      "العبوة : 30 جم."
+    ],
+    "comp_en": [
+      "Sodium Hyaluronate + Chamomile Extract + Propolis Extract + Panthenol.",
+      "Xylitol + Lactobacillus Ferment.",
+      "Pack size : 30 g."
+    ],
+    "usp_ar": "يساعد على ترطيب وتهدئة اللثة ودعم نظافة الفم، 30 جم.",
+    "usp_en": "Helps moisturize and soothe gums while supporting daily oral care, 30 g.",
+    "sort": 10,
+    "published": true
+  }
+]

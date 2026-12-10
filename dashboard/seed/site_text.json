@@ -26,18 +26,18 @@
   },
   {
     "key": "hero.title",
-    "ar": "تصنيع دوائي مصري<br><span class=\"bg-gradient-to-l from-brand-cyan to-brand-mint bg-clip-text text-transparent\">بمعايير عالمية</span>",
-    "en": "Egyptian Pharmaceutical Manufacturing<br>with Global Standards"
+    "ar": "منتجات دوائية<br><span class=\"bg-gradient-to-l from-brand-cyan to-brand-mint bg-clip-text text-transparent\">بمعايير عالمية</span>",
+    "en": "Pharmaceutical Products<br>with Global Standards"
   },
   {
     "key": "hero.subtitle",
     "ar": "جودة عالمية، فاعلية مثبتة، وأسعار تدعم المريض المصري. نلتزم في بيوجين بتقديم حلول دوائية ومكملات غذائية متكاملة تعتمد على أفضل المواد الخام عالمياً.",
-    "en": "Global quality, proven efficacy, and prices that support the Egyptian patient."
+    "en": "Global quality, proven efficacy, and prices that support the Egyptian patient. At Biogen we are committed to providing integrated pharmaceutical solutions and food supplements built on the best raw materials in the world."
   },
   {
     "key": "hero.m1",
-    "ar": "منتجات مسجلة",
-    "en": "Registered Products"
+    "ar": "منتجات",
+    "en": "Products"
   },
   {
     "key": "hero.m2",
@@ -60,19 +60,9 @@
     "en": "Pharmacy Distribution"
   },
   {
-    "key": "float.certified",
-    "ar": "جودة معتمدة",
-    "en": "Certified Quality"
-  },
-  {
     "key": "float.affordable",
     "ar": "أسعار موفرة",
     "en": "Affordable Price"
-  },
-  {
-    "key": "float.rd",
-    "ar": "أبحاث وتطوير",
-    "en": "Research & Development"
   },
   {
     "key": "float.safety",
@@ -87,7 +77,7 @@
   {
     "key": "float.tagline",
     "ar": "حلول دوائية شاملة بجودة عالمية وأسعار تنافسية",
-    "en": "Comprehensive pharmaceutical solutions"
+    "en": "Comprehensive pharmaceutical solutions with global quality and competitive prices"
   },
   {
     "key": "about.tag",
@@ -102,17 +92,17 @@
   {
     "key": "about.desc",
     "ar": "شركة بيوجين للصناعات الدوائية هي كيان مصري يهدف إلى سد الفجوة في السوق الدوائي من خلال دمج الجودة الفائقة والفعالية العلاجية مع السعر العادل والموفر للمستهلك.",
-    "en": "Biogen Pharmaceutical Industry is an Egyptian entity..."
+    "en": "Biogen Pharmaceutical Industry is an Egyptian entity working to close the gap in the pharmaceutical market by combining high quality and therapeutic efficacy with a fair price that saves the consumer money."
   },
   {
     "key": "about.rd",
-    "ar": "الأبحاث والتطوير",
-    "en": "Research & Development"
+    "ar": "تسجيل المنتجات",
+    "en": "Product Registration"
   },
   {
     "key": "about.qc",
-    "ar": "رقابة ومطابقة الجودة",
-    "en": "Quality Control"
+    "ar": "متابعة الجودة",
+    "en": "Quality Follow-up"
   },
   {
     "key": "services.tag",
@@ -126,33 +116,33 @@
   },
   {
     "key": "services.s1.title",
-    "ar": "التصنيع الدوائي",
-    "en": "Manufacturing"
+    "ar": "تصنيع لدى مصنع معتمد",
+    "en": "Manufactured at a certified facility"
   },
   {
     "key": "services.s1.desc",
-    "ar": "منشآت مجهزة بأحدث التقنيات لإنتاج عالي الجودة بشكل مستقر.",
-    "en": "Facilities equipped with the latest technologies for consistent, high-quality production."
+    "ar": "منتجاتنا تُصنَّع لدى مصنع معتمد، حسب مواصفات المنتج المسجّل.",
+    "en": "Our products are manufactured at a certified facility, to the registered product specification."
   },
   {
     "key": "services.s2.title",
-    "ar": "البحث والتطوير",
-    "en": "R&D"
+    "ar": "تسجيل المنتجات",
+    "en": "Product Registration"
   },
   {
     "key": "services.s2.desc",
-    "ar": "نركز على ابتكار وتطوير تركيبات صيدلانية متطورة.",
-    "en": "We focus on innovating."
+    "ar": "نسجّل منتجاتنا لدى الجهات المختصة قبل طرحها في السوق.",
+    "en": "Our products are registered with the competent authorities before launch."
   },
   {
     "key": "services.s3.title",
-    "ar": "رقابة الجودة",
-    "en": "Quality Control"
+    "ar": "متابعة الجودة",
+    "en": "Quality Follow-up"
   },
   {
     "key": "services.s3.desc",
-    "ar": "فحص دقيق لكافة المواد الخام والمنتجات النهائية.",
-    "en": "Comprehensive testing."
+    "ar": "نتابع الجودة مع المصنع المعتمد على مستوى كل تشغيلة.",
+    "en": "We follow quality with the certified facility for every batch."
   },
   {
     "key": "services.s4.title",
@@ -162,7 +152,7 @@
   {
     "key": "services.s4.desc",
     "ar": "شبكة توزيع مرنة تضمن توافر المنتجات الدائم.",
-    "en": "Flexible network."
+    "en": "A flexible distribution network that keeps products consistently available in pharmacies and medical centres."
   },
   {
     "key": "products.tag",
@@ -177,7 +167,7 @@
   {
     "key": "products.subtitle",
     "ar": "مجموعة مختارة بعناية لتحقيق أفضل النتائج العلاجية بأسعار تنافسية",
-    "en": "Carefully selected portfolio."
+    "en": "A carefully selected range to achieve the best therapeutic results at fair, competitive prices."
   },
   {
     "key": "products.view_details",
@@ -191,18 +181,18 @@
   },
   {
     "key": "products.coming_title",
-    "ar": "منتجات جديدة قيد التطوير",
-    "en": "Under Development"
+    "ar": "منتجات جديدة قريباً",
+    "en": "More Products Soon"
   },
   {
     "key": "products.coming_desc",
-    "ar": "منتجات جديدة متميزة حالياً في مراحل التطوير والتسجيل.",
-    "en": "New products coming soon."
+    "ar": "منتجات جديدة في مراحل التسجيل.",
+    "en": "New products in registration."
   },
   {
     "key": "products.status_desc",
-    "ar": "منتجات جديدة متميزة حالياً في مراحل التطوير والتسجيل النهائي لإضافتها للمجموعة قريباً.",
-    "en": "New products are in registration stages."
+    "ar": "منتجات جديدة في مراحل التسجيل، هتنضم للمجموعة قريباً.",
+    "en": "New products are in registration and will join the range soon."
   },
   {
     "key": "why.tag",
@@ -222,7 +212,7 @@
   {
     "key": "why.p1.text",
     "ar": "الاعتماد الحصري على مصادر عالمية معتمدة لضمان نقاء المادة الفعالة.",
-    "en": "Exclusive reliance on global sources."
+    "en": "Exclusive reliance on approved international sources to guarantee the purity and stability of the active ingredient."
   },
   {
     "key": "why.p2.title",
@@ -232,7 +222,7 @@
   {
     "key": "why.p2.text",
     "ar": "منتجات مصممة بدقة لتحقيق النتيجة المرجوة.",
-    "en": "Precisely designed."
+    "en": "Products precisely designed to achieve the intended result, strengthening the doctor's confidence when writing the prescription."
   },
   {
     "key": "why.p3.title",
@@ -242,7 +232,7 @@
   {
     "key": "why.p3.text",
     "ar": "البديل الذكي والأوفر للمريض المصري في ظل التحديات الحالية.",
-    "en": "Affordable alternative."
+    "en": "The smart, more affordable alternative for the Egyptian patient, without any compromise on quality."
   },
   {
     "key": "why.p4.title",
@@ -252,7 +242,7 @@
   {
     "key": "why.p4.text",
     "ar": "إمداد ثابت ودائم في السوق مع تقديم تسهيلات تجارية.",
-    "en": "Stable market supply."
+    "en": "Stable, continuous supply to the market, with commercial facilities and strong discounts for pharmacies and distributors."
   },
   {
     "key": "footer.follow",
@@ -260,14 +250,9 @@
     "en": "Follow Us"
   },
   {
-    "key": "pd.back",
-    "ar": "العودة للمنتجات",
-    "en": "Back"
-  },
-  {
-    "key": "pd.inquire",
-    "ar": "استفسار عن هذا المنتج",
-    "en": "Inquire"
+    "key": "footer.contact",
+    "ar": "تواصل معنا",
+    "en": "Contact Us"
   },
   {
     "key": "footer.phone",
@@ -283,5 +268,20 @@
     "key": "footer.address",
     "ar": "[العنوان]",
     "en": "[address]"
+  },
+  {
+    "key": "footer.rights",
+    "ar": "جميع الحقوق محفوظة.",
+    "en": "All rights reserved."
+  },
+  {
+    "key": "pd.back",
+    "ar": "العودة للمنتجات",
+    "en": "Back"
+  },
+  {
+    "key": "pd.inquire",
+    "ar": "استفسار عن هذا المنتج",
+    "en": "Inquire"
   }
 ]

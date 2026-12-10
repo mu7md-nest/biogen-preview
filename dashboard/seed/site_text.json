@@ -65,11 +65,6 @@
     "en": "Affordable Price"
   },
   {
-    "key": "float.safety",
-    "ar": "أمان عالي",
-    "en": "High Safety Profile"
-  },
-  {
     "key": "float.distribution",
     "ar": "توزيع مستمر",
     "en": "Continuous Distribution"
@@ -221,8 +216,8 @@
   },
   {
     "key": "why.p2.text",
-    "ar": "منتجات مصممة بدقة لتحقيق النتيجة المرجوة.",
-    "en": "Products precisely designed to achieve the intended result, strengthening the doctor's confidence when writing the prescription."
+    "ar": "تركيبات مختارة بعناية من مواد خام موثوقة.",
+    "en": "Formulations carefully selected from trusted raw materials."
   },
   {
     "key": "why.p3.title",

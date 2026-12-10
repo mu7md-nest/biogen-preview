@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة تحكم بيوجين</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- login -->
+<section id="login" class="login hidden">
+  <div class="login-card">
+    <h1>لوحة تحكم بيوجين</h1>
+    <p class="muted">ادخل عشان تعدّل المنتجات ونصوص الموقع.</p>
+    <form id="loginForm" autocomplete="on">
+      <label for="user" id="userLabel" class="field hidden">
+        <span>الإيميل</span>
+        <input id="user" type="email" inputmode="email" autocomplete="username">
+      </label>
+      <label for="pass" class="field">
+        <span id="passLabel">كلمة السر</span>
+        <input id="pass" type="password" autocomplete="current-password" required>
+      </label>
+      <button type="submit" class="btn primary wide">دخول</button>
+      <p id="loginError" class="error hidden"></p>
+    </form>
+    <p class="mode" id="modeNote"></p>
+  </div>
+</section>
+
+<!-- app -->
+<section id="app" class="hidden">
+  <header class="topbar">
+    <div class="brand">لوحة تحكم بيوجين</div>
+    <button id="logoutBtn" class="btn ghost small">خروج</button>
+  </header>
+
+  <main id="main">
+    <!-- products list -->
+    <section id="view-products">
+      <div class="view-head">
+        <h2>المنتجات</h2>
+        <button id="addBtn" class="btn primary small">+ منتج جديد</button>
+      </div>
+      <ul id="productList" class="list"></ul>
+      <p id="productEmpty" class="muted hidden">مفيش منتجات لسه.</p>
+    </section>
+
+    <!-- editor -->
+    <section id="view-editor" class="hidden">
+      <div class="view-head">
+        <h2 id="editorTitle">تعديل منتج</h2>
+        <button id="backBtn" class="btn ghost small">رجوع</button>
+      </div>
+      <form id="productForm" class="form">
+        <div class="img-block">
+          <img id="imgPreview" alt="صورة المنتج" class="img-preview">
+          <div class="img-actions">
+            <label class="btn ghost small file-btn">
+              تغيير الصورة
+              <input id="imgInput" type="file" accept="image/*" class="hidden">
+            </label>
+            <span class="muted small" id="imgHint">أفضل مقاس ٥٦٠ بكسل في العرض</span>
+          </div>
+        </div>
+
+        <label class="field"><span>الاسم بالعربي</span><input id="f_name_ar" required></label>
+        <label class="field"><span>الاسم بالإنجليزي</span><input id="f_name_en" dir="ltr" required></label>
+        <label class="field"><span>التصنيف بالعربي</span><input id="f_cat_ar"></label>
+        <label class="field"><span>التصنيف بالإنجليزي</span><input id="f_cat_en" dir="ltr"></label>
+        <label class="field"><span>الوصف بالعربي</span><textarea id="f_desc_ar" rows="5"></textarea></label>
+        <label class="field"><span>الوصف بالإنجليزي</span><textarea id="f_desc_en" dir="ltr" rows="5"></textarea></label>
+        <label class="field"><span>الميزة (اللي في الكارت) بالعربي</span><textarea id="f_usp_ar" rows="2"></textarea></label>
+        <label class="field"><span>الميزة بالإنجليزي</span><textarea id="f_usp_en" dir="ltr" rows="2"></textarea></label>
+        <label class="field"><span>التركيب بالعربي (سطر لكل مكوّن)</span><textarea id="f_comp_ar" rows="4"></textarea></label>
+        <label class="field"><span>التركيب بالإنجليزي (سطر لكل مكوّن)</span><textarea id="f_comp_en" dir="ltr" rows="4"></textarea></label>
+        <label class="field"><span>الرابط (حروف إنجليزي وشرطات، بيستخدم في العنوان)</span><input id="f_slug" dir="ltr"></label>
+        <label class="switch"><input id="f_published" type="checkbox"><span>ظاهر على الموقع</span></label>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">حفظ</button>
+          <button type="button" id="deleteBtn" class="btn danger">حذف المنتج</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- text -->
+    <section id="view-text" class="hidden">
+      <div class="view-head">
+        <h2>نصوص الموقع</h2>
+      </div>
+      <label class="field search"><span>دور على نص</span><input id="textFilter" placeholder="اكتب كلمة"></label>
+      <div id="textList" class="text-list"></div>
+    </section>
+  </main>
+
+  <nav class="tabs">
+    <button id="tabProducts" class="tab active">المنتجات</button>
+    <button id="tabText" class="tab">نصوص الموقع</button>
+  </nav>
+</section>
+
+<!-- toast -->
+<div id="toast" class="toast hidden"></div>
+
+<!-- confirm -->
+<div id="confirm" class="overlay hidden">
+  <div class="dialog">
+    <p id="confirmText">متأكد؟</p>
+    <div class="actions">
+      <button id="confirmYes" class="btn danger">حذف</button>
+      <button id="confirmNo" class="btn ghost">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<script src="../store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1178,7 +1178,8 @@
     .card-more { display: flex; align-items: center; justify-content: space-between; margin-top: .9rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.07); color: #67e8f9; font-size: .8rem; font-weight: 700; letter-spacing: .01em; }
     .card-more i { font-size: .75rem; transition: transform .3s ease; }
     .product-card:hover .card-more i { transform: translateX(-4px); }
-    html[dir="ltr"] .product-card:hover .card-more i { transform: translateX(4px); }
+    html[dir="ltr"] .card-more i { transform: scaleX(-1); }
+    html[dir="ltr"] .product-card:hover .card-more i { transform: scaleX(-1) translateX(-4px); }
     body.light-mode .card-more { color: #0e7490; border-top-color: rgba(15,23,42,.08); }
     .card-cat { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .02em; color: #67e8f9; background: rgba(5, 191, 219, .1); border: 1px solid rgba(5, 191, 219, .25); padding: .25rem .6rem; border-radius: 999px; margin-bottom: .6rem; }
     .card-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

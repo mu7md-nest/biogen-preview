@@ -1153,6 +1153,31 @@
     .float-card:hover {
       animation-play-state: paused;
     }
+
+    /* ---- تنسيق وصف المنتج (Markdown) ---- */
+    .pd-md { color: #cbd5e1; font-size: 1rem; line-height: 1.95; }
+    .pd-md .pd-h { color: #ffffff; font-weight: 800; line-height: 1.5; margin: 1.35rem 0 .6rem; letter-spacing: -.01em; }
+    .pd-md .pd-h1 { font-size: 1.45rem; }
+    .pd-md .pd-h2 { font-size: 1.22rem; }
+    .pd-md .pd-h3 { font-size: 1.06rem; }
+    .pd-md .pd-h:first-child { margin-top: 0; }
+    .pd-md .pd-p { margin: 0 0 .9rem; }
+    .pd-md .pd-ul, .pd-md .pd-ol { margin: .2rem 0 1.1rem; padding-inline-start: 1.35rem; }
+    .pd-md .pd-ul { list-style: none; }
+    .pd-md .pd-ul li { position: relative; padding-inline-start: 1.1rem; margin-bottom: .5rem; }
+    .pd-md .pd-ul li::before { content: ''; position: absolute; inset-inline-start: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, #05BFDB, #10B981); }
+    .pd-md .pd-ol { list-style: decimal; }
+    .pd-md .pd-ol li { margin-bottom: .5rem; }
+    .pd-md .pd-note { border-inline-start: 3px solid #10B981; background: rgba(16,185,129,.08); padding: .8rem 1rem; border-radius: 12px; margin: .4rem 0 1.1rem; color: #d1fae5; }
+    .pd-md strong { color: #ffffff; font-weight: 700; }
+    body.light-mode .pd-md { color: #334155; }
+    body.light-mode .pd-md .pd-h, body.light-mode .pd-md strong { color: #0f172a; }
+    body.light-mode .pd-md .pd-note { color: #065f46; }
+
+    /* ---- كارت المنتج: وصف مختصر + تنسيق ---- */
+    .card-cat { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .02em; color: #67e8f9; background: rgba(5, 191, 219, .1); border: 1px solid rgba(5, 191, 219, .25); padding: .25rem .6rem; border-radius: 999px; margin-bottom: .6rem; }
+    .card-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    body.light-mode .card-cat { color: #0e7490; background: rgba(5, 191, 219, .08); }
   </style>
 </head>
 
@@ -1430,7 +1455,7 @@
         <div>
           <span class="pd-category" id="pd-category"></span>
           <h1 class="text-3xl md:text-4xl font-black text-white mb-6" id="pd-name"></h1>
-          <p class="text-slate-300 text-base leading-loose mb-6" id="pd-desc"></p>
+          <div class="pd-md mb-6" id="pd-desc"></div>
           <div class="composition-box" id="pd-composition-box">
             <h3 id="pd-composition-title">Composition</h3>
             <ul id="pd-composition"></ul>
@@ -1684,6 +1709,51 @@
 
     let currentLang = 'en'; let currentProductId = null; let savedScrollPos = 0;
 
+
+    /* ---- Markdown خفيف لوصف المنتج: عناوين، عريض، نقط، أرقام، ملاحظة ---- */
+    function mdInline(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+    }
+    function mdToHtml(src) {
+      var lines = String(src == null ? '' : src).replace(/\r/g, '').split('\n');
+      var out = [], para = [], list = null;
+      function flushPara() { if (para.length) { out.push('<p class="pd-p">' + para.map(mdInline).join('<br>') + '</p>'); para = []; } }
+      function flushList() { if (list) { out.push('</' + list + '>'); list = null; } }
+      lines.forEach(function (raw) {
+        var line = raw.trim();
+        if (!line) { flushPara(); flushList(); return; }
+        var h = line.match(/^(#{1,6})\s+(.*)$/);
+        if (h) { flushPara(); flushList(); var lvl = Math.min(h[1].length, 3); out.push('<h' + (lvl + 2) + ' class="pd-h pd-h' + lvl + '">' + mdInline(h[2]) + '</h' + (lvl + 2) + '>'); return; }
+        var ul = line.match(/^[-*]\s+(.*)$/);
+        if (ul) { flushPara(); if (list !== 'ul') { flushList(); out.push('<ul class="pd-ul">'); list = 'ul'; } out.push('<li>' + mdInline(ul[1]) + '</li>'); return; }
+        var ol = line.match(/^\d+[.)]\s+(.*)$/);
+        if (ol) { flushPara(); if (list !== 'ol') { flushList(); out.push('<ol class="pd-ol">'); list = 'ol'; } out.push('<li>' + mdInline(ol[1]) + '</li>'); return; }
+        var note = line.match(/^>\s?(.*)$/);
+        if (note) { flushPara(); flushList(); out.push('<div class="pd-note">' + mdInline(note[1]) + '</div>'); return; }
+        flushList(); para.push(line);
+      });
+      flushPara(); flushList();
+      return out.join('');
+    }
+    function mdPlain(str) {
+      return String(str == null ? '' : str).replace(/^#{1,6}\s+/gm, '').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1$2').replace(/^[-*]\s+/gm, '').replace(/^>\s?/gm, '').replace(/\s+/g, ' ').trim();
+    }
+    /* الوصف المختصر للكارت: أول فقرة في وصف المنتج (اللي قبل أول عنوان) */
+    function cardSummary(p) {
+      var blocks = String(p.description[currentLang] || '').split(/\n\s*\n/);
+      for (var i = 0; i < blocks.length; i++) {
+        if (!/^\s*#/.test(blocks[i])) {
+          var t = mdPlain(blocks[i]);
+          if (t.length > 170) t = t.slice(0, 167).replace(/[\s،,.:;]+\S*$/, '') + '…';
+          return t;
+        }
+      }
+      return '';
+    }
+
     function buildProductCards() {
       const grid = document.getElementById('productsGrid'); if (!grid) return;
       let html = '';
@@ -1691,9 +1761,9 @@
       orderedProducts.forEach((p, idx) => {
         const delay = (idx % 3) + 1;
         if (p.comingSoon) {
-          html += `<div class="product-card no-click reveal reveal-delay-${delay} relative"><div class="coming-soon-badge">${i18n['products.coming_soon'][currentLang]}</div><div class="product-img-wrap"><img src="${p.image}" alt="${p.name[currentLang]} - Biogen" loading="lazy"></div><div class="p-6"><h3 class="text-xl font-bold text-slate-500 mb-2">${p.name[currentLang]}</h3><p class="text-slate-500 text-sm leading-relaxed">${p.description[currentLang]}</p></div></div>`;
+          html += `<div class="product-card no-click reveal reveal-delay-${delay} relative"><div class="coming-soon-badge">${i18n['products.coming_soon'][currentLang]}</div><div class="product-img-wrap"><img src="${p.image}" alt="${p.name[currentLang]} - Biogen" loading="lazy"></div><div class="p-6"><span class="card-cat">${p.category[currentLang]}</span><h3 class="text-xl font-bold text-slate-500 mb-2">${p.name[currentLang]}</h3><p class="text-slate-500 text-sm leading-relaxed card-desc">${cardSummary(p)}</p></div></div>`;
         } else {
-          html += `<div class="product-card reveal reveal-delay-${delay}" onclick="openProductDetail('${p.id}')"><div class="product-img-wrap"><img src="${p.image}" alt="${p.name[currentLang]} - Biogen" loading="lazy"><div class="product-hover"><span><i class="fa-solid fa-eye"></i> ${i18n['products.view_details'][currentLang]}</span></div></div><div class="p-6"><h3 class="text-xl font-bold text-white mb-2">${p.name[currentLang]}</h3><p class="text-slate-400 text-sm leading-relaxed mb-4">${p.description[currentLang]}</p><div class="usp-badge"><i class="fa-solid fa-circle-check text-brand-mint ml-1"></i> ${p.usp[currentLang]}</div></div></div>`;
+          html += `<div class="product-card reveal reveal-delay-${delay}" onclick="openProductDetail('${p.id}')"><div class="product-img-wrap"><img src="${p.image}" alt="${p.name[currentLang]} - Biogen" loading="lazy"><div class="product-hover"><span><i class="fa-solid fa-eye"></i> ${i18n['products.view_details'][currentLang]}</span></div></div><div class="p-6"><span class="card-cat">${p.category[currentLang]}</span><h3 class="text-xl font-bold text-white mb-2">${p.name[currentLang]}</h3><p class="text-slate-400 text-sm leading-relaxed mb-4 card-desc">${cardSummary(p)}</p><div class="usp-badge"><i class="fa-solid fa-circle-check text-brand-mint ml-1"></i> ${p.usp[currentLang]}</div></div></div>`;
         }
       });
       grid.innerHTML = html;
@@ -1706,9 +1776,9 @@
       document.getElementById('pd-image').src = product.image;
       document.getElementById('pd-category').textContent = product.category[currentLang];
       document.getElementById('pd-name').textContent = product.name[currentLang];
-      document.getElementById('pd-desc').textContent = product.description[currentLang];
+      document.getElementById('pd-desc').innerHTML = mdToHtml(product.description[currentLang]);
       document.getElementById('pd-composition-title').textContent = currentLang === 'ar' ? 'التركيب والتركيزات' : 'Composition & Strengths';
-      document.getElementById('pd-composition').innerHTML = product.composition[currentLang].map(item => `<li>${item}</li>`).join('');
+      document.getElementById('pd-composition').innerHTML = product.composition[currentLang].map(item => `<li>${mdInline(item)}</li>`).join('');
       document.getElementById('pd-usp').textContent = product.usp[currentLang];
       document.getElementById('pd-back-text').textContent = i18n['pd.back'][currentLang];
       document.getElementById('pd-wa-text').textContent = i18n['pd.inquire'][currentLang];

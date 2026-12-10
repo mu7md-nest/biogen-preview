@@ -1488,23 +1488,22 @@
             loading="lazy">
         </div>
         <!--
-          بلوك التواصل — القيم دي مؤقتة ولازم تتكتب قبل النشر:
-            footer.phone   رقم التليفون بالصيغة الدولية +20...
-            footer.email   الإيميل الرسمي
-            footer.address العنوان الكامل
-          لما تحط الرقم شيل كلاس "is-todo" من اللينك، وبدّل href="tel:" و href="mailto:".
+          بلوك التواصل — القيم دي بتتعدل من لوحة التحكم (نصوص الموقع) من غير كود:
+            footer.phone   الرقم (اتحط: 01503900903) — اللينك بيتحول لـ tel: تلقائي
+            footer.email   الإيميل الرسمي — لسه مؤقت، بيتحول لـ mailto: أول ما يتحط
+            footer.address العنوان الكامل — لسه مؤقت
         -->
         <div>
           <h4 class="text-white font-bold text-base mb-5" data-i18n="footer.contact">تواصل معنا</h4>
           <ul class="footer-contact">
             <li><i class="fa-solid fa-phone text-brand-cyan"></i>
-              <a class="is-todo" href="tel:+20" data-i18n="footer.phone">[رقم التليفون]</a>
+              <a id="footer-phone" href="tel:+201503900903" data-i18n="footer.phone">01503900903</a>
             </li>
             <li><i class="fa-solid fa-envelope text-brand-cyan"></i>
-              <a class="is-todo" href="mailto:" data-i18n="footer.email">[البريد الإلكتروني]</a>
+              <a id="footer-email" class="is-todo" href="mailto:" data-i18n="footer.email">[البريد الإلكتروني]</a>
             </li>
             <li><i class="fa-solid fa-location-dot text-brand-cyan"></i>
-              <span class="is-todo" data-i18n="footer.address">[العنوان]</span>
+              <span id="footer-address" class="is-todo" data-i18n="footer.address">[العنوان]</span>
             </li>
           </ul>
         </div>
@@ -1712,7 +1711,7 @@
       'why.p4.title': { ar: 'التوافر المستمر', en: 'Availability' }, 'why.p4.text': { ar: 'إمداد ثابت ودائم في السوق مع تقديم تسهيلات تجارية.', en: 'Stable, continuous supply to the market, with commercial facilities and strong discounts for pharmacies and distributors.' },
       'footer.follow': { ar: 'تابعنا', en: 'Follow Us' },
       'footer.contact': { ar: 'تواصل معنا', en: 'Contact Us' },
-      'footer.phone': { ar: '[رقم التليفون]', en: '[phone number]' },
+      'footer.phone': { ar: '01503900903', en: '01503900903' },
       'footer.email': { ar: '[البريد الإلكتروني]', en: '[email address]' },
       'footer.address': { ar: '[العنوان]', en: '[address]' },
       'footer.rights': { ar: 'جميع الحقوق محفوظة.', en: 'All rights reserved.' },
@@ -1760,10 +1759,31 @@
       document.getElementById('main-content').style.display = ''; window.scrollTo(0, savedScrollPos);
     }
 
+    // يربط روابط التواصل بالقيم اللي جاية من لوحة التحكم (footer.phone / footer.email)
+    function applyContactLinks() {
+      const phone = i18n['footer.phone'] ? i18n['footer.phone'][currentLang] : '';
+      const email = i18n['footer.email'] ? i18n['footer.email'][currentLang] : '';
+      const ph = document.getElementById('footer-phone');
+      if (ph && phone && phone.indexOf('[') === -1) {
+        let d = String(phone).replace(/[^0-9]/g, '');
+        if (d.indexOf('20') === 0 && d.length > 11) { d = '+' + d; }
+        else if (d.charAt(0) === '0') { d = '+20' + d.slice(1); }
+        else { d = '+20' + d; }
+        ph.setAttribute('href', 'tel:' + d);
+        ph.classList.remove('is-todo');
+      }
+      const em = document.getElementById('footer-email');
+      if (em && email && email.indexOf('@') > -1) {
+        em.setAttribute('href', 'mailto:' + email);
+        em.classList.remove('is-todo');
+      }
+    }
+
     function setLanguage(lang) {
       currentLang = lang; document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
       document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
       document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.dataset.i18n; if (i18n[key]) el.innerHTML = i18n[key][lang]; });
+      applyContactLinks();
       buildProductCards(); if (currentProductId) openProductDetail(currentProductId);
       try { localStorage.setItem('biogen-lang', lang); } catch (e) {}
     }
@@ -1945,4 +1965,4 @@
   </script>
 </body>
 
-  </html>
+</html>
